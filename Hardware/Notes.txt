@@ -1,0 +1,17 @@
+Pedal - Matrix
+MatrixMakerPeterson Rev A.  Rework: jumper J19-1 J19-4
+MIDIExtender Rev B. Add wire 5V1 to MidiOut pins 1 and 5
+
+Wire MidiExtender GND to MM GND
+Wire ME 5V to MM VDD/VCC (note, 5V)
+Wire ME ThruInv pin 2 to MM J8-24 (C11, RC7 - Txout)
+
+Rows on J8-1:23 odd
+Cols on J19-2:6 even (4=7(clk))
+
+
+Keys - matrix
+PICBreakout rev B.  Use one 16 pin 156 for the rows, set A and set B.  This goes to J4, so rows are A0 C0 ... A5 C5.
+Use one 12 pin 156 for TWO 6 pin columns, separately routed to the bottom 6 of J2.  Cols are RD1 RD5 ...D3 D7
+Just need to make sure tha the cols and rows go to the same board.
+

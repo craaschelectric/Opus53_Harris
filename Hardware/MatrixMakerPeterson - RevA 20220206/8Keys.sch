@@ -1,0 +1,625 @@
+EESchema Schematic File Version 2
+LIBS:power
+LIBS:device
+LIBS:switches
+LIBS:relays
+LIBS:motors
+LIBS:transistors
+LIBS:conn
+LIBS:linear
+LIBS:regul
+LIBS:74xx
+LIBS:cmos4000
+LIBS:adc-dac
+LIBS:memory
+LIBS:xilinx
+LIBS:microcontrollers
+LIBS:dsp
+LIBS:microchip
+LIBS:analog_switches
+LIBS:motorola
+LIBS:texas
+LIBS:intel
+LIBS:audio
+LIBS:interface
+LIBS:digital-audio
+LIBS:philips
+LIBS:display
+LIBS:cypress
+LIBS:siliconi
+LIBS:opto
+LIBS:atmel
+LIBS:contrib
+LIBS:valves
+LIBS:156adapter-cache
+EELAYER 25 0
+EELAYER END
+$Descr A4 11693 8268
+encoding utf-8
+Sheet 3 3
+Title ""
+Date ""
+Rev ""
+Comp ""
+Comment1 ""
+Comment2 ""
+Comment3 ""
+Comment4 ""
+$EndDescr
+$Comp
+L SW_SPST SW1
+U 1 1 5AADC33E
+P 1000 1550
+F 0 "SW1" H 700 1600 50  0000 C CNN
+F 1 "MX1A-F1NW" H 1350 1600 50  0000 C CNN
+F 2 "CLRConnector:MX1A-F1NW" H 1000 1550 50  0001 C CNN
+F 3 "" H 1000 1550 50  0001 C CNN
+	1    1000 1550
+	1    0    0    -1  
+$EndComp
+$Comp
+L SW_SPST SW2
+U 1 1 5AADC57D
+P 1000 1650
+F 0 "SW2" H 700 1700 50  0000 C CNN
+F 1 "MX1A-F1NW" H 1350 1700 50  0000 C CNN
+F 2 "CLRConnector:MX1A-F1NW" H 1000 1650 50  0001 C CNN
+F 3 "" H 1000 1650 50  0001 C CNN
+	1    1000 1650
+	1    0    0    -1  
+$EndComp
+$Comp
+L SW_SPST SW3
+U 1 1 5AADC5A5
+P 1000 1750
+F 0 "SW3" H 700 1800 50  0000 C CNN
+F 1 "MX1A-F1NW" H 1350 1800 50  0000 C CNN
+F 2 "CLRConnector:MX1A-F1NW" H 1000 1750 50  0001 C CNN
+F 3 "" H 1000 1750 50  0001 C CNN
+	1    1000 1750
+	1    0    0    -1  
+$EndComp
+$Comp
+L SW_SPST SW4
+U 1 1 5AADC5D0
+P 1000 1850
+F 0 "SW4" H 700 1900 50  0000 C CNN
+F 1 "MX1A-F1NW" H 1350 1900 50  0000 C CNN
+F 2 "CLRConnector:MX1A-F1NW" H 1000 1850 50  0001 C CNN
+F 3 "" H 1000 1850 50  0001 C CNN
+	1    1000 1850
+	1    0    0    -1  
+$EndComp
+$Comp
+L SW_SPST SW5
+U 1 1 5AADC676
+P 1000 1950
+F 0 "SW5" H 700 2000 50  0000 C CNN
+F 1 "MX1A-F1NW" H 1350 2000 50  0000 C CNN
+F 2 "CLRConnector:MX1A-F1NW" H 1000 1950 50  0001 C CNN
+F 3 "" H 1000 1950 50  0001 C CNN
+	1    1000 1950
+	1    0    0    -1  
+$EndComp
+$Comp
+L SW_SPST SW6
+U 1 1 5AADC67C
+P 1000 2050
+F 0 "SW6" H 700 2100 50  0000 C CNN
+F 1 "MX1A-F1NW" H 1350 2100 50  0000 C CNN
+F 2 "CLRConnector:MX1A-F1NW" H 1000 2050 50  0001 C CNN
+F 3 "" H 1000 2050 50  0001 C CNN
+	1    1000 2050
+	1    0    0    -1  
+$EndComp
+$Comp
+L SW_SPST SW7
+U 1 1 5AADC682
+P 1000 2150
+F 0 "SW7" H 700 2200 50  0000 C CNN
+F 1 "MX1A-F1NW" H 1350 2200 50  0000 C CNN
+F 2 "CLRConnector:MX1A-F1NW" H 1000 2150 50  0001 C CNN
+F 3 "" H 1000 2150 50  0001 C CNN
+	1    1000 2150
+	1    0    0    -1  
+$EndComp
+$Comp
+L SW_SPST SW8
+U 1 1 5AADC688
+P 1000 2250
+F 0 "SW8" H 700 2300 50  0000 C CNN
+F 1 "MX1A-F1NW" H 1350 2300 50  0000 C CNN
+F 2 "CLRConnector:MX1A-F1NW" H 1000 2250 50  0001 C CNN
+F 3 "" H 1000 2250 50  0001 C CNN
+	1    1000 2250
+	1    0    0    -1  
+$EndComp
+$Comp
+L SW_SPST SW9
+U 1 1 5AADDD74
+P 1000 3550
+F 0 "SW9" H 700 3600 50  0000 C CNN
+F 1 "MX1A-F1NW" H 1350 3600 50  0000 C CNN
+F 2 "CLRConnector:MX1A-F1NW" H 1000 3550 50  0001 C CNN
+F 3 "" H 1000 3550 50  0001 C CNN
+	1    1000 3550
+	1    0    0    -1  
+$EndComp
+$Comp
+L SW_SPST SW10
+U 1 1 5AADDD7A
+P 1000 3650
+F 0 "SW10" H 700 3700 50  0000 C CNN
+F 1 "MX1A-F1NW" H 1350 3700 50  0000 C CNN
+F 2 "CLRConnector:MX1A-F1NW" H 1000 3650 50  0001 C CNN
+F 3 "" H 1000 3650 50  0001 C CNN
+	1    1000 3650
+	1    0    0    -1  
+$EndComp
+$Comp
+L SW_SPST SW11
+U 1 1 5AADDD80
+P 1000 3750
+F 0 "SW11" H 700 3800 50  0000 C CNN
+F 1 "MX1A-F1NW" H 1350 3800 50  0000 C CNN
+F 2 "CLRConnector:MX1A-F1NW" H 1000 3750 50  0001 C CNN
+F 3 "" H 1000 3750 50  0001 C CNN
+	1    1000 3750
+	1    0    0    -1  
+$EndComp
+$Comp
+L SW_SPST SW12
+U 1 1 5AADDD86
+P 1000 3850
+F 0 "SW12" H 700 3900 50  0000 C CNN
+F 1 "MX1A-F1NW" H 1350 3900 50  0000 C CNN
+F 2 "CLRConnector:MX1A-F1NW" H 1000 3850 50  0001 C CNN
+F 3 "" H 1000 3850 50  0001 C CNN
+	1    1000 3850
+	1    0    0    -1  
+$EndComp
+$Comp
+L SW_SPST SW13
+U 1 1 5AADDD8C
+P 1000 3950
+F 0 "SW13" H 700 4000 50  0000 C CNN
+F 1 "MX1A-F1NW" H 1350 4000 50  0000 C CNN
+F 2 "CLRConnector:MX1A-F1NW" H 1000 3950 50  0001 C CNN
+F 3 "" H 1000 3950 50  0001 C CNN
+	1    1000 3950
+	1    0    0    -1  
+$EndComp
+$Comp
+L SW_SPST SW14
+U 1 1 5AADDD92
+P 1000 4050
+F 0 "SW14" H 700 4100 50  0000 C CNN
+F 1 "MX1A-F1NW" H 1350 4100 50  0000 C CNN
+F 2 "CLRConnector:MX1A-F1NW" H 1000 4050 50  0001 C CNN
+F 3 "" H 1000 4050 50  0001 C CNN
+	1    1000 4050
+	1    0    0    -1  
+$EndComp
+$Comp
+L SW_SPST SW15
+U 1 1 5AADDD98
+P 1000 4150
+F 0 "SW15" H 700 4200 50  0000 C CNN
+F 1 "MX1A-F1NW" H 1350 4200 50  0000 C CNN
+F 2 "CLRConnector:MX1A-F1NW" H 1000 4150 50  0001 C CNN
+F 3 "" H 1000 4150 50  0001 C CNN
+	1    1000 4150
+	1    0    0    -1  
+$EndComp
+$Comp
+L SW_SPST SW16
+U 1 1 5AADDD9E
+P 1000 4250
+F 0 "SW16" H 700 4300 50  0000 C CNN
+F 1 "MX1A-F1NW" H 1350 4300 50  0000 C CNN
+F 2 "CLRConnector:MX1A-F1NW" H 1000 4250 50  0001 C CNN
+F 3 "" H 1000 4250 50  0001 C CNN
+	1    1000 4250
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	800  1550 800  2400
+Wire Wire Line
+	800  3550 800  4400
+Connection ~ 800  1650
+Connection ~ 800  1750
+Connection ~ 800  1850
+Connection ~ 800  1950
+Connection ~ 800  2050
+Connection ~ 800  2150
+Connection ~ 800  2250
+Connection ~ 800  3650
+Connection ~ 800  3750
+Connection ~ 800  3850
+Connection ~ 800  3950
+Connection ~ 800  4050
+Connection ~ 800  4150
+Connection ~ 800  4250
+Text Notes 3000 1200 0    60   ~ 0
+Diodes, 1n4148. Anode toward switch. Drive signal is high
+Wire Bus Line
+	5950 1550 5950 4400
+Wire Bus Line
+	5950 4400 8500 4400
+Entry Wire Line
+	5850 1650 5950 1750
+Entry Wire Line
+	5850 1550 5950 1650
+Entry Wire Line
+	5850 1750 5950 1850
+Entry Wire Line
+	5850 1850 5950 1950
+Entry Wire Line
+	5850 1950 5950 2050
+Entry Wire Line
+	5850 2050 5950 2150
+Entry Wire Line
+	5850 2150 5950 2250
+Entry Wire Line
+	5850 2250 5950 2350
+Entry Wire Line
+	5850 3550 5950 3650
+Entry Wire Line
+	5850 3650 5950 3750
+Entry Wire Line
+	5850 3750 5950 3850
+Entry Wire Line
+	5850 3850 5950 3950
+Entry Wire Line
+	5850 3950 5950 4050
+Entry Wire Line
+	5850 4050 5950 4150
+Entry Wire Line
+	5850 4150 5950 4250
+Entry Wire Line
+	5850 4250 5950 4350
+Text Label 5700 1550 0    60   ~ 0
+D0
+Text Label 5700 1650 0    60   ~ 0
+D1
+Text Label 5700 1750 0    60   ~ 0
+D2
+Text Label 5700 1850 0    60   ~ 0
+D3
+Text Label 5700 1950 0    60   ~ 0
+D4
+Text Label 5700 2050 0    60   ~ 0
+D5
+Text Label 5700 2150 0    60   ~ 0
+D6
+Text Label 5700 2250 0    60   ~ 0
+D7
+Text Label 5700 3550 0    60   ~ 0
+D0
+Text Label 5700 3650 0    60   ~ 0
+D1
+Text Label 5700 3750 0    60   ~ 0
+D2
+Text Label 5700 3850 0    60   ~ 0
+D3
+Text Label 5700 3950 0    60   ~ 0
+D4
+Text Label 5700 4050 0    60   ~ 0
+D5
+Text Label 5700 4150 0    60   ~ 0
+D6
+Text Label 5700 4250 0    60   ~ 0
+D7
+Text Label 7450 4400 0    60   ~ 0
+D[0:7]
+Text HLabel 800  2400 3    60   Output ~ 0
+DRIVESWON
+Text HLabel 800  4400 3    60   Output ~ 0
+DRIVESWOFF
+Text HLabel 8500 4400 2    60   Output ~ 0
+D[0:7]
+Wire Wire Line
+	1200 1550 4850 1550
+Wire Wire Line
+	5150 1550 5850 1550
+Wire Wire Line
+	5850 1650 5450 1650
+Wire Wire Line
+	1200 1650 5150 1650
+Wire Wire Line
+	1200 1750 4850 1750
+Wire Wire Line
+	5150 1750 5850 1750
+Wire Wire Line
+	5850 1850 5450 1850
+Wire Wire Line
+	1200 1850 5150 1850
+Wire Wire Line
+	1200 1950 4850 1950
+Wire Wire Line
+	5150 1950 5850 1950
+Wire Wire Line
+	5850 2050 5450 2050
+Wire Wire Line
+	1200 2050 5150 2050
+Wire Wire Line
+	1200 2150 4850 2150
+Wire Wire Line
+	5150 2150 5850 2150
+Wire Wire Line
+	5850 2250 5450 2250
+Wire Wire Line
+	1200 2250 5150 2250
+Wire Wire Line
+	5150 3550 5850 3550
+Wire Wire Line
+	5850 3650 5450 3650
+Wire Wire Line
+	5150 3750 5850 3750
+Wire Wire Line
+	5850 3850 5450 3850
+Wire Wire Line
+	5150 3950 5850 3950
+Wire Wire Line
+	5850 4050 5450 4050
+Wire Wire Line
+	5150 4150 5850 4150
+Wire Wire Line
+	5850 4250 5450 4250
+Connection ~ 2000 1550
+Connection ~ 3100 1650
+Connection ~ 1900 1750
+Connection ~ 3250 1850
+Connection ~ 1800 1950
+Connection ~ 3400 2050
+Connection ~ 1700 2150
+Connection ~ 3550 2250
+Wire Wire Line
+	1200 3550 4850 3550
+Wire Wire Line
+	1200 3650 5150 3650
+Wire Wire Line
+	1200 3750 4850 3750
+Wire Wire Line
+	1200 3850 5150 3850
+Wire Wire Line
+	1200 3950 4850 3950
+Wire Wire Line
+	1200 4050 5150 4050
+Wire Wire Line
+	1200 4150 4850 4150
+Wire Wire Line
+	1200 4250 5150 4250
+Connection ~ 2000 3550
+Connection ~ 3100 3650
+Connection ~ 1900 3750
+Connection ~ 3250 3850
+Connection ~ 1800 3950
+Connection ~ 3400 4050
+Connection ~ 1700 4150
+Connection ~ 3550 4250
+Text GLabel 7100 2550 2    60   Input ~ 0
+D0
+Text Label 6950 2550 0    60   ~ 0
+D0
+Text Label 6950 2650 0    60   ~ 0
+D1
+Text Label 6950 2750 0    60   ~ 0
+D2
+Text Label 6950 2850 0    60   ~ 0
+D3
+Text Label 6950 2950 0    60   ~ 0
+D4
+Text Label 6950 3050 0    60   ~ 0
+D5
+Text Label 6950 3150 0    60   ~ 0
+D6
+Text Label 6950 3250 0    60   ~ 0
+D7
+Wire Wire Line
+	6400 2550 7100 2550
+Wire Wire Line
+	7100 2650 6700 2650
+Wire Wire Line
+	6400 2750 7100 2750
+Wire Wire Line
+	7100 2850 6700 2850
+Wire Wire Line
+	6400 2950 7100 2950
+Wire Wire Line
+	7100 3050 6700 3050
+Wire Wire Line
+	6400 3150 7100 3150
+Wire Wire Line
+	7100 3250 6700 3250
+Text GLabel 7100 2650 2    60   Input ~ 0
+D1
+Text GLabel 7100 2750 2    60   Input ~ 0
+D2
+Text GLabel 7100 2850 2    60   Input ~ 0
+D3
+Text GLabel 7100 2950 2    60   Input ~ 0
+D4
+Text GLabel 7100 3050 2    60   Input ~ 0
+D5
+Text GLabel 7100 3150 2    60   Input ~ 0
+D6
+Text GLabel 7100 3250 2    60   Input ~ 0
+D7
+$Comp
+L D_Schottky D1
+U 1 1 5ACDAE29
+P 5000 1550
+F 0 "D1" H 5200 1500 50  0000 C CNN
+F 1 "1n4148" H 5450 1500 50  0000 C CNN
+F 2 "Diodes_THT:D_A-405_P10.16mm_Horizontal" H 5000 1550 50  0001 C CNN
+F 3 "" H 5000 1550 50  0001 C CNN
+	1    5000 1550
+	-1   0    0    1   
+$EndComp
+$Comp
+L D_Schottky D17
+U 1 1 5ACDAE9F
+P 5300 1650
+F 0 "D17" H 5500 1600 50  0000 C CNN
+F 1 "1n4148" H 5750 1600 50  0000 C CNN
+F 2 "Diodes_THT:D_A-405_P10.16mm_Horizontal" H 5300 1650 50  0001 C CNN
+F 3 "" H 5300 1650 50  0001 C CNN
+	1    5300 1650
+	-1   0    0    1   
+$EndComp
+$Comp
+L D_Schottky D10
+U 1 1 5ACDB012
+P 5000 1750
+F 0 "D10" H 5200 1700 50  0000 C CNN
+F 1 "1n4148" H 5450 1700 50  0000 C CNN
+F 2 "Diodes_THT:D_A-405_P10.16mm_Horizontal" H 5000 1750 50  0001 C CNN
+F 3 "" H 5000 1750 50  0001 C CNN
+	1    5000 1750
+	-1   0    0    1   
+$EndComp
+$Comp
+L D_Schottky D18
+U 1 1 5ACDB018
+P 5300 1850
+F 0 "D18" H 5500 1800 50  0000 C CNN
+F 1 "1n4148" H 5750 1800 50  0000 C CNN
+F 2 "Diodes_THT:D_A-405_P10.16mm_Horizontal" H 5300 1850 50  0001 C CNN
+F 3 "" H 5300 1850 50  0001 C CNN
+	1    5300 1850
+	-1   0    0    1   
+$EndComp
+$Comp
+L D_Schottky D11
+U 1 1 5ACDB08E
+P 5000 1950
+F 0 "D11" H 5200 1900 50  0000 C CNN
+F 1 "1n4148" H 5450 1900 50  0000 C CNN
+F 2 "Diodes_THT:D_A-405_P10.16mm_Horizontal" H 5000 1950 50  0001 C CNN
+F 3 "" H 5000 1950 50  0001 C CNN
+	1    5000 1950
+	-1   0    0    1   
+$EndComp
+$Comp
+L D_Schottky D19
+U 1 1 5ACDB094
+P 5300 2050
+F 0 "D19" H 5500 2000 50  0000 C CNN
+F 1 "1n4148" H 5750 2000 50  0000 C CNN
+F 2 "Diodes_THT:D_A-405_P10.16mm_Horizontal" H 5300 2050 50  0001 C CNN
+F 3 "" H 5300 2050 50  0001 C CNN
+	1    5300 2050
+	-1   0    0    1   
+$EndComp
+$Comp
+L D_Schottky D12
+U 1 1 5ACDB09A
+P 5000 2150
+F 0 "D12" H 5200 2100 50  0000 C CNN
+F 1 "1n4148" H 5450 2100 50  0000 C CNN
+F 2 "Diodes_THT:D_A-405_P10.16mm_Horizontal" H 5000 2150 50  0001 C CNN
+F 3 "" H 5000 2150 50  0001 C CNN
+	1    5000 2150
+	-1   0    0    1   
+$EndComp
+$Comp
+L D_Schottky D20
+U 1 1 5ACDB0A0
+P 5300 2250
+F 0 "D20" H 5500 2200 50  0000 C CNN
+F 1 "1n4148" H 5750 2200 50  0000 C CNN
+F 2 "Diodes_THT:D_A-405_P10.16mm_Horizontal" H 5300 2250 50  0001 C CNN
+F 3 "" H 5300 2250 50  0001 C CNN
+	1    5300 2250
+	-1   0    0    1   
+$EndComp
+$Comp
+L D_Schottky D13
+U 1 1 5ACDB222
+P 5000 3550
+F 0 "D13" H 5200 3500 50  0000 C CNN
+F 1 "1n4148" H 5450 3500 50  0000 C CNN
+F 2 "Diodes_THT:D_A-405_P10.16mm_Horizontal" H 5000 3550 50  0001 C CNN
+F 3 "" H 5000 3550 50  0001 C CNN
+	1    5000 3550
+	-1   0    0    1   
+$EndComp
+$Comp
+L D_Schottky D21
+U 1 1 5ACDB228
+P 5300 3650
+F 0 "D21" H 5500 3600 50  0000 C CNN
+F 1 "1n4148" H 5750 3600 50  0000 C CNN
+F 2 "Diodes_THT:D_A-405_P10.16mm_Horizontal" H 5300 3650 50  0001 C CNN
+F 3 "" H 5300 3650 50  0001 C CNN
+	1    5300 3650
+	-1   0    0    1   
+$EndComp
+$Comp
+L D_Schottky D14
+U 1 1 5ACDB22E
+P 5000 3750
+F 0 "D14" H 5200 3700 50  0000 C CNN
+F 1 "1n4148" H 5450 3700 50  0000 C CNN
+F 2 "Diodes_THT:D_A-405_P10.16mm_Horizontal" H 5000 3750 50  0001 C CNN
+F 3 "" H 5000 3750 50  0001 C CNN
+	1    5000 3750
+	-1   0    0    1   
+$EndComp
+$Comp
+L D_Schottky D22
+U 1 1 5ACDB234
+P 5300 3850
+F 0 "D22" H 5500 3800 50  0000 C CNN
+F 1 "1n4148" H 5750 3800 50  0000 C CNN
+F 2 "Diodes_THT:D_A-405_P10.16mm_Horizontal" H 5300 3850 50  0001 C CNN
+F 3 "" H 5300 3850 50  0001 C CNN
+	1    5300 3850
+	-1   0    0    1   
+$EndComp
+$Comp
+L D_Schottky D15
+U 1 1 5ACDB23A
+P 5000 3950
+F 0 "D15" H 5200 3900 50  0000 C CNN
+F 1 "1n4148" H 5450 3900 50  0000 C CNN
+F 2 "Diodes_THT:D_A-405_P10.16mm_Horizontal" H 5000 3950 50  0001 C CNN
+F 3 "" H 5000 3950 50  0001 C CNN
+	1    5000 3950
+	-1   0    0    1   
+$EndComp
+$Comp
+L D_Schottky D23
+U 1 1 5ACDB240
+P 5300 4050
+F 0 "D23" H 5500 4000 50  0000 C CNN
+F 1 "1n4148" H 5750 4000 50  0000 C CNN
+F 2 "Diodes_THT:D_A-405_P10.16mm_Horizontal" H 5300 4050 50  0001 C CNN
+F 3 "" H 5300 4050 50  0001 C CNN
+	1    5300 4050
+	-1   0    0    1   
+$EndComp
+$Comp
+L D_Schottky D16
+U 1 1 5ACDB246
+P 5000 4150
+F 0 "D16" H 5200 4100 50  0000 C CNN
+F 1 "1n4148" H 5450 4100 50  0000 C CNN
+F 2 "Diodes_THT:D_A-405_P10.16mm_Horizontal" H 5000 4150 50  0001 C CNN
+F 3 "" H 5000 4150 50  0001 C CNN
+	1    5000 4150
+	-1   0    0    1   
+$EndComp
+$Comp
+L D_Schottky D24
+U 1 1 5ACDB24C
+P 5300 4250
+F 0 "D24" H 5500 4200 50  0000 C CNN
+F 1 "1n4148" H 5750 4200 50  0000 C CNN
+F 2 "Diodes_THT:D_A-405_P10.16mm_Horizontal" H 5300 4250 50  0001 C CNN
+F 3 "" H 5300 4250 50  0001 C CNN
+	1    5300 4250
+	-1   0    0    1   
+$EndComp
+$EndSCHEMATC

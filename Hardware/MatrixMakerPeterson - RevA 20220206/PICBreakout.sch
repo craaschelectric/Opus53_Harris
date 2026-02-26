@@ -1,0 +1,992 @@
+EESchema Schematic File Version 4
+EELAYER 30 0
+EELAYER END
+$Descr B 17000 11000
+encoding utf-8
+Sheet 1 2
+Title ""
+Date ""
+Rev ""
+Comp ""
+Comment1 ""
+Comment2 ""
+Comment3 ""
+Comment4 ""
+$EndDescr
+$Sheet
+S 700  600  700  500 
+U 5BA655A7
+F0 "Mounting" 60
+F1 "Mounting.sch" 60
+$EndSheet
+Wire Wire Line
+	7250 10400 7150 10400
+Wire Wire Line
+	7150 10400 7150 10350
+$Comp
+L power:VDD #PWR05
+U 1 1 5D036C40
+P 10650 -3750
+F 0 "#PWR05" H 10650 -3900 50  0001 C CNN
+F 1 "VDD" H 10650 -3600 50  0000 C CNN
+F 2 "" H 10650 -3750 50  0001 C CNN
+F 3 "" H 10650 -3750 50  0001 C CNN
+	1    10650 -3750
+	1    0    0    -1  
+$EndComp
+$Comp
+L power:GND #PWR08
+U 1 1 5D036C46
+P 11600 -3550
+F 0 "#PWR08" H 11600 -3800 50  0001 C CNN
+F 1 "GND" H 11600 -3700 50  0000 C CNN
+F 2 "" H 11600 -3550 50  0001 C CNN
+F 3 "" H 11600 -3550 50  0001 C CNN
+	1    11600 -3550
+	0    -1   -1   0   
+$EndComp
+Text Label 11500 -3750 0    60   ~ 0
+nRST
+Wire Wire Line
+	11450 -3550 11600 -3550
+Wire Wire Line
+	11450 -3750 11850 -3750
+Wire Wire Line
+	12050 -3650 11450 -3650
+Text Label 11500 -3650 0    60   ~ 0
+SYNC
+Wire Wire Line
+	10650 -3750 10950 -3750
+Wire Wire Line
+	10850 -3650 10950 -3650
+Text Label 11550 -3850 0    50   ~ 0
+MSTOUT
+$Comp
+L power:GND #PWR06
+U 1 1 5D09F3E7
+P 10850 -3650
+F 0 "#PWR06" H 10850 -3900 50  0001 C CNN
+F 1 "GND" H 10850 -3800 50  0000 C CNN
+F 2 "" H 10850 -3650 50  0001 C CNN
+F 3 "" H 10850 -3650 50  0001 C CNN
+	1    10850 -3650
+	0    1    1    0   
+$EndComp
+Wire Wire Line
+	18650 1750 18650 1800
+Wire Wire Line
+	19250 1800 19250 1750
+Connection ~ 19250 1800
+$Comp
+L power:GND #PWR?
+U 1 1 5D07AF23
+P 19500 1800
+AR Path="/5CFC7757/5D07AF23" Ref="#PWR?"  Part="1" 
+AR Path="/5CFEE74D/5D07AF23" Ref="#PWR?"  Part="1" 
+AR Path="/5CE81FF5/5D07AF23" Ref="#PWR?"  Part="1" 
+AR Path="/5CE982AE/5D07AF23" Ref="#PWR?"  Part="1" 
+AR Path="/5BA655A7/5D01C728/5D07AF23" Ref="#PWR?"  Part="1" 
+AR Path="/5D01CD70/5D07AF23" Ref="#PWR?"  Part="1" 
+AR Path="/5D08CCAD/5D07AF23" Ref="#PWR?"  Part="1" 
+AR Path="/5D117FD0/5D07AF23" Ref="#PWR?"  Part="1" 
+AR Path="/5D07AF23" Ref="#PWR019"  Part="1" 
+F 0 "#PWR019" H 19500 1550 50  0001 C CNN
+F 1 "GND" H 19500 1650 50  0000 C CNN
+F 2 "" H 19500 1800 50  0001 C CNN
+F 3 "" H 19500 1800 50  0001 C CNN
+	1    19500 1800
+	0    -1   -1   0   
+$EndComp
+Wire Wire Line
+	19250 1800 19500 1800
+Wire Wire Line
+	11450 -3850 12250 -3850
+$Comp
+L CLRLibrary:PIC18F24Q10_SO U1
+U 1 1 5F0CD839
+P 19900 -2150
+F 0 "U1" H 19900 -2035 50  0000 C CNN
+F 1 "PIC18F26Q10-SS" H 19900 -2126 50  0000 C CNN
+F 2 "Package_SO:SSOP-28_5.3x10.2mm_P0.65mm" H 20000 -2100 50  0001 C CNN
+F 3 "" H 20000 -2100 50  0001 C CNN
+	1    19900 -2150
+	1    0    0    -1  
+$EndComp
+$Comp
+L Connector_Generic:Conn_01x05 J3
+U 1 1 5F10A059
+P 19800 -2850
+F 0 "J3" H 19880 -2808 50  0000 L CNN
+F 1 "Conn_01x05" H 19880 -2899 50  0000 L CNN
+F 2 "Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical" H 19800 -2850 50  0001 C CNN
+F 3 "~" H 19800 -2850 50  0001 C CNN
+	1    19800 -2850
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	19600 -3050 19300 -3050
+Wire Wire Line
+	19300 -3050 19300 -2000
+Wire Wire Line
+	19300 -2000 19450 -2000
+Wire Wire Line
+	19600 -2750 19250 -2750
+Wire Wire Line
+	19250 -2750 19250 -2450
+Wire Wire Line
+	19250 -2450 20450 -2450
+Wire Wire Line
+	20450 -2450 20450 -2000
+Wire Wire Line
+	20450 -2000 20350 -2000
+Wire Wire Line
+	20350 -1900 20550 -1900
+Wire Wire Line
+	20550 -1900 20550 -2500
+Wire Wire Line
+	20550 -2500 19400 -2500
+Wire Wire Line
+	19400 -2500 19400 -2650
+Wire Wire Line
+	19400 -2650 19600 -2650
+$Comp
+L power:VDD #PWR?
+U 1 1 5F124115
+P 19100 -2950
+AR Path="/5CFC7757/5F124115" Ref="#PWR?"  Part="1" 
+AR Path="/5CFEE74D/5F124115" Ref="#PWR?"  Part="1" 
+AR Path="/5CE81FF5/5F124115" Ref="#PWR?"  Part="1" 
+AR Path="/5CE982AE/5F124115" Ref="#PWR?"  Part="1" 
+AR Path="/5BA655A7/5D01C728/5F124115" Ref="#PWR?"  Part="1" 
+AR Path="/5D01CD70/5F124115" Ref="#PWR?"  Part="1" 
+AR Path="/5D08CCAD/5F124115" Ref="#PWR?"  Part="1" 
+AR Path="/5D117FD0/5F124115" Ref="#PWR?"  Part="1" 
+AR Path="/5F124115" Ref="#PWR0103"  Part="1" 
+F 0 "#PWR0103" H 19100 -3100 50  0001 C CNN
+F 1 "VDD" H 19100 -2800 50  0000 C CNN
+F 2 "" H 19100 -2950 50  0001 C CNN
+F 3 "" H 19100 -2950 50  0001 C CNN
+	1    19100 -2950
+	0    -1   -1   0   
+$EndComp
+Wire Wire Line
+	19600 -2950 19100 -2950
+$Comp
+L power:GND #PWR0104
+U 1 1 5F12D389
+P 19000 -2750
+F 0 "#PWR0104" H 19000 -3000 50  0001 C CNN
+F 1 "GND" H 19000 -2900 50  0000 C CNN
+F 2 "" H 19000 -2750 50  0001 C CNN
+F 3 "" H 19000 -2750 50  0001 C CNN
+	1    19000 -2750
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	19600 -2850 19000 -2850
+Wire Wire Line
+	19000 -2850 19000 -2750
+Text Label 19200 -1900 0    50   ~ 0
+RA0
+Text Label 19200 -1800 0    50   ~ 0
+RA1
+Text Label 19200 -1700 0    50   ~ 0
+RA2
+Text Label 19200 -1600 0    50   ~ 0
+RA3
+Text Label 19200 -1500 0    50   ~ 0
+RA4
+Text Label 19200 -1400 0    50   ~ 0
+RA5
+Text Label 19200 -1100 0    50   ~ 0
+RA6
+Text Label 19200 -1200 0    50   ~ 0
+RA7
+Wire Wire Line
+	19450 -1900 18850 -1900
+Wire Wire Line
+	19450 -1800 18850 -1800
+Wire Wire Line
+	19450 -1700 18850 -1700
+Wire Wire Line
+	19450 -1600 18850 -1600
+Wire Wire Line
+	19450 -1500 18850 -1500
+Wire Wire Line
+	19450 -1400 18850 -1400
+Wire Wire Line
+	19450 -1200 18850 -1200
+Wire Wire Line
+	19450 -1100 18850 -1100
+Text Label 19150 -1000 0    50   ~ 0
+RC0
+Text Label 19150 -900 0    50   ~ 0
+RC1
+Text Label 19150 -800 0    50   ~ 0
+RC2
+Text Label 20450 -700 0    50   ~ 0
+RC4
+Text Label 20450 -800 0    50   ~ 0
+RC5
+Text Label 20450 -900 0    50   ~ 0
+RC6
+Text Label 20450 -1000 0    50   ~ 0
+RC7
+Wire Wire Line
+	19050 -900 19450 -900
+Text Label 19150 -700 0    50   ~ 0
+RC3
+Wire Wire Line
+	19050 -1000 19450 -1000
+Wire Wire Line
+	19050 -700 19450 -700
+Wire Wire Line
+	19050 -800 19450 -800
+Wire Wire Line
+	20350 -900 20750 -900
+Wire Wire Line
+	20350 -1000 20750 -1000
+Wire Wire Line
+	20350 -700 20750 -700
+Wire Wire Line
+	20350 -800 20750 -800
+Wire Wire Line
+	20850 -1800 20350 -1800
+Text Label 20550 -1800 0    50   ~ 0
+CLK
+Wire Wire Line
+	20800 -1700 20350 -1700
+Text Label 20450 -1700 0    50   ~ 0
+PEROUT
+Wire Wire Line
+	20800 -1600 20350 -1600
+Text Label 20500 -1600 0    50   ~ 0
+MSTOUT
+Wire Wire Line
+	20800 -1500 20350 -1500
+Text Label 20500 -1500 0    50   ~ 0
+SYNC
+$Comp
+L power:GND #PWR?
+U 1 1 5F2369A8
+P 18750 -1300
+AR Path="/5CFC7757/5F2369A8" Ref="#PWR?"  Part="1" 
+AR Path="/5CFEE74D/5F2369A8" Ref="#PWR?"  Part="1" 
+AR Path="/5CE81FF5/5F2369A8" Ref="#PWR?"  Part="1" 
+AR Path="/5CE982AE/5F2369A8" Ref="#PWR?"  Part="1" 
+AR Path="/5BA655A7/5D01C728/5F2369A8" Ref="#PWR?"  Part="1" 
+AR Path="/5D01CD70/5F2369A8" Ref="#PWR?"  Part="1" 
+AR Path="/5D08CCAD/5F2369A8" Ref="#PWR?"  Part="1" 
+AR Path="/5D117FD0/5F2369A8" Ref="#PWR?"  Part="1" 
+AR Path="/5F2369A8" Ref="#PWR0107"  Part="1" 
+F 0 "#PWR0107" H 18750 -1550 50  0001 C CNN
+F 1 "GND" H 18750 -1450 50  0000 C CNN
+F 2 "" H 18750 -1300 50  0001 C CNN
+F 3 "" H 18750 -1300 50  0001 C CNN
+	1    18750 -1300
+	0    1    1    0   
+$EndComp
+$Comp
+L power:GND #PWR?
+U 1 1 5F236A33
+P 20900 -1100
+AR Path="/5CFC7757/5F236A33" Ref="#PWR?"  Part="1" 
+AR Path="/5CFEE74D/5F236A33" Ref="#PWR?"  Part="1" 
+AR Path="/5CE81FF5/5F236A33" Ref="#PWR?"  Part="1" 
+AR Path="/5CE982AE/5F236A33" Ref="#PWR?"  Part="1" 
+AR Path="/5BA655A7/5D01C728/5F236A33" Ref="#PWR?"  Part="1" 
+AR Path="/5D01CD70/5F236A33" Ref="#PWR?"  Part="1" 
+AR Path="/5D08CCAD/5F236A33" Ref="#PWR?"  Part="1" 
+AR Path="/5D117FD0/5F236A33" Ref="#PWR?"  Part="1" 
+AR Path="/5F236A33" Ref="#PWR0108"  Part="1" 
+F 0 "#PWR0108" H 20900 -1350 50  0001 C CNN
+F 1 "GND" H 20900 -1250 50  0000 C CNN
+F 2 "" H 20900 -1100 50  0001 C CNN
+F 3 "" H 20900 -1100 50  0001 C CNN
+	1    20900 -1100
+	0    -1   -1   0   
+$EndComp
+Wire Wire Line
+	19450 -1300 18750 -1300
+Wire Wire Line
+	20900 -1100 20350 -1100
+Wire Wire Line
+	21150 -1200 20350 -1200
+$Comp
+L Connector_Generic:Conn_02x05_Odd_Even J1
+U 1 1 5F279C05
+P 11150 -3650
+F 0 "J1" H 11200 -3233 50  0000 C CNN
+F 1 "Conn_02x05_Odd_Even" H 11200 -3324 50  0000 C CNN
+F 2 "CLRLibrary:RibbonCableSocket_10_OddEven" H 11150 -3650 50  0001 C CNN
+F 3 "~" H 11150 -3650 50  0001 C CNN
+	1    11150 -3650
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	10950 -3850 10950 -4150
+Wire Wire Line
+	10950 -4150 10400 -4150
+Wire Wire Line
+	10400 -3550 10950 -3550
+Text Label 10550 -4150 0    50   ~ 0
+PEROUT
+Text Label 10450 -3550 0    50   ~ 0
+CLK
+$Comp
+L CLRLibrary:PIC16F1525 U3
+U 1 1 600BA71E
+P 22500 -1950
+F 0 "U3" H 22750 -1913 60  0000 C CNN
+F 1 "PIC16F1525" H 22750 -2019 60  0000 C CNN
+F 2 "Package_SO:SO-14_3.9x8.65mm_P1.27mm" H 22500 -1950 60  0001 C CNN
+F 3 "" H 22500 -1950 60  0001 C CNN
+	1    22500 -1950
+	1    0    0    -1  
+$EndComp
+$Comp
+L CLRLibrary:DIP-USB-B-TYPE-FMAL_4+2P-2.0-90D_ JP1
+U 1 1 600BBA4C
+P 20600 550
+F 0 "JP1" H 21328 592 45  0000 L CNN
+F 1 "DIP-USB-B-TYPE-FMAL_4+2P-2.0-90D_" H 21328 508 45  0000 L CNN
+F 2 "CLRConnector:USB4+2-2.5-90D-15.8X12MM" H 20600 550 50  0001 C CNN
+F 3 "" H 20600 550 50  0001 C CNN
+F 4 "320010018" H 20630 700 20  0001 C CNN "SKU"
+	1    20600 550 
+	1    0    0    -1  
+$EndComp
+$Comp
+L Regulator_Linear:LM1117-3.3 U2
+U 1 1 600BC814
+P 18950 850
+F 0 "U2" H 18950 1092 50  0000 C CNN
+F 1 "LM1117-3.3" H 18950 1001 50  0000 C CNN
+F 2 "Package_TO_SOT_SMD:SOT-223-3_TabPin2" H 18950 850 50  0001 C CNN
+F 3 "http://www.ti.com/lit/ds/symlink/lm1117.pdf" H 18950 850 50  0001 C CNN
+	1    18950 850 
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	18650 1800 19250 1800
+Wire Wire Line
+	20500 400  19750 400 
+Wire Wire Line
+	18650 400  18650 850 
+Connection ~ 18650 850 
+Wire Wire Line
+	18650 850  18650 1450
+Wire Wire Line
+	19250 1450 19250 850 
+Connection ~ 19250 850 
+Text Label 19550 400  0    50   ~ 0
+5V
+Text Label 19400 850  0    50   ~ 0
+3V3
+$Comp
+L power:GND #PWR?
+U 1 1 600E2F4E
+P 20500 700
+AR Path="/5CFC7757/600E2F4E" Ref="#PWR?"  Part="1" 
+AR Path="/5CFEE74D/600E2F4E" Ref="#PWR?"  Part="1" 
+AR Path="/5CE81FF5/600E2F4E" Ref="#PWR?"  Part="1" 
+AR Path="/5CE982AE/600E2F4E" Ref="#PWR?"  Part="1" 
+AR Path="/5BA655A7/5D01C728/600E2F4E" Ref="#PWR?"  Part="1" 
+AR Path="/5D01CD70/600E2F4E" Ref="#PWR?"  Part="1" 
+AR Path="/5D08CCAD/600E2F4E" Ref="#PWR?"  Part="1" 
+AR Path="/5D117FD0/600E2F4E" Ref="#PWR?"  Part="1" 
+AR Path="/600E2F4E" Ref="#PWR04"  Part="1" 
+F 0 "#PWR04" H 20500 450 50  0001 C CNN
+F 1 "GND" H 20500 550 50  0000 C CNN
+F 2 "" H 20500 700 50  0001 C CNN
+F 3 "" H 20500 700 50  0001 C CNN
+	1    20500 700 
+	1    0    0    -1  
+$EndComp
+$Comp
+L Connector_Generic:Conn_01x02 J9
+U 1 1 600E3BA0
+P 19950 600
+F 0 "J9" H 20030 592 50  0000 L CNN
+F 1 "Conn_01x02" H 20030 501 50  0000 L CNN
+F 2 "CLRConnector:H2-2.54" H 19950 600 50  0001 C CNN
+F 3 "~" H 19950 600 50  0001 C CNN
+	1    19950 600 
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	19750 700  19750 850 
+Wire Wire Line
+	19250 850  19450 850 
+Wire Wire Line
+	19750 600  19750 400 
+Connection ~ 19750 400 
+Wire Wire Line
+	19750 400  18650 400 
+$Comp
+L power:VDD #PWR?
+U 1 1 600FC25F
+P 19750 700
+AR Path="/5CFC7757/600FC25F" Ref="#PWR?"  Part="1" 
+AR Path="/5CFEE74D/600FC25F" Ref="#PWR?"  Part="1" 
+AR Path="/5CE81FF5/600FC25F" Ref="#PWR?"  Part="1" 
+AR Path="/5CE982AE/600FC25F" Ref="#PWR?"  Part="1" 
+AR Path="/5BA655A7/5D01C728/600FC25F" Ref="#PWR?"  Part="1" 
+AR Path="/5D01CD70/600FC25F" Ref="#PWR?"  Part="1" 
+AR Path="/5D08CCAD/600FC25F" Ref="#PWR?"  Part="1" 
+AR Path="/5D117FD0/600FC25F" Ref="#PWR?"  Part="1" 
+AR Path="/600FC25F" Ref="#PWR03"  Part="1" 
+F 0 "#PWR03" H 19750 550 50  0001 C CNN
+F 1 "VDD" H 19750 850 50  0000 C CNN
+F 2 "" H 19750 700 50  0001 C CNN
+F 3 "" H 19750 700 50  0001 C CNN
+	1    19750 700 
+	0    -1   -1   0   
+$EndComp
+Connection ~ 19750 700 
+Wire Wire Line
+	20550 -2500 23450 -2500
+Wire Wire Line
+	23450 -2500 23450 -1500
+Wire Wire Line
+	23450 -1500 23200 -1500
+Connection ~ 20550 -2500
+Wire Wire Line
+	20450 -2450 23400 -2450
+Wire Wire Line
+	23400 -2450 23400 -1600
+Wire Wire Line
+	23400 -1600 23200 -1600
+Connection ~ 20450 -2450
+Wire Wire Line
+	19300 -3050 19300 -3300
+Wire Wire Line
+	19300 -3300 22100 -3300
+Wire Wire Line
+	22100 -3300 22100 -1400
+Wire Wire Line
+	22100 -1400 22300 -1400
+Connection ~ 19300 -3050
+$Comp
+L power:VDD #PWR?
+U 1 1 6012BD57
+P 21950 -1700
+AR Path="/5CFC7757/6012BD57" Ref="#PWR?"  Part="1" 
+AR Path="/5CFEE74D/6012BD57" Ref="#PWR?"  Part="1" 
+AR Path="/5CE81FF5/6012BD57" Ref="#PWR?"  Part="1" 
+AR Path="/5CE982AE/6012BD57" Ref="#PWR?"  Part="1" 
+AR Path="/5BA655A7/5D01C728/6012BD57" Ref="#PWR?"  Part="1" 
+AR Path="/5D01CD70/6012BD57" Ref="#PWR?"  Part="1" 
+AR Path="/5D08CCAD/6012BD57" Ref="#PWR?"  Part="1" 
+AR Path="/5D117FD0/6012BD57" Ref="#PWR?"  Part="1" 
+AR Path="/6012BD57" Ref="#PWR09"  Part="1" 
+F 0 "#PWR09" H 21950 -1850 50  0001 C CNN
+F 1 "VDD" H 21950 -1550 50  0000 C CNN
+F 2 "" H 21950 -1700 50  0001 C CNN
+F 3 "" H 21950 -1700 50  0001 C CNN
+	1    21950 -1700
+	0    -1   -1   0   
+$EndComp
+$Comp
+L power:GND #PWR010
+U 1 1 6012C1F4
+P 23600 -1700
+F 0 "#PWR010" H 23600 -1950 50  0001 C CNN
+F 1 "GND" H 23600 -1850 50  0000 C CNN
+F 2 "" H 23600 -1700 50  0001 C CNN
+F 3 "" H 23600 -1700 50  0001 C CNN
+	1    23600 -1700
+	0    -1   -1   0   
+$EndComp
+$Comp
+L power:VDD #PWR?
+U 1 1 6012C698
+P 21150 -1200
+AR Path="/5CFC7757/6012C698" Ref="#PWR?"  Part="1" 
+AR Path="/5CFEE74D/6012C698" Ref="#PWR?"  Part="1" 
+AR Path="/5CE81FF5/6012C698" Ref="#PWR?"  Part="1" 
+AR Path="/5CE982AE/6012C698" Ref="#PWR?"  Part="1" 
+AR Path="/5BA655A7/5D01C728/6012C698" Ref="#PWR?"  Part="1" 
+AR Path="/5D01CD70/6012C698" Ref="#PWR?"  Part="1" 
+AR Path="/5D08CCAD/6012C698" Ref="#PWR?"  Part="1" 
+AR Path="/5D117FD0/6012C698" Ref="#PWR?"  Part="1" 
+AR Path="/6012C698" Ref="#PWR07"  Part="1" 
+F 0 "#PWR07" H 21150 -1350 50  0001 C CNN
+F 1 "VDD" H 21150 -1050 50  0000 C CNN
+F 2 "" H 21150 -1200 50  0001 C CNN
+F 3 "" H 21150 -1200 50  0001 C CNN
+	1    21150 -1200
+	0    1    1    0   
+$EndComp
+Text Label 20500 -1400 0    60   ~ 0
+nRST
+Wire Wire Line
+	20350 -1400 20850 -1400
+Wire Wire Line
+	20350 -1300 20850 -1300
+Text Label 20500 -1300 0    50   ~ 0
+RB0
+Wire Wire Line
+	21950 -1700 22300 -1700
+Wire Wire Line
+	23200 -1700 23600 -1700
+Text Label 23300 -1400 0    50   ~ 0
+RA2
+Text Label 23300 -1300 0    50   ~ 0
+RC0
+Text Label 23300 -1200 0    50   ~ 0
+RC1
+Text Label 23300 -1100 0    50   ~ 0
+RC2
+Wire Wire Line
+	23200 -1200 23600 -1200
+Wire Wire Line
+	23200 -1300 23600 -1300
+Wire Wire Line
+	23200 -1100 23600 -1100
+Text Label 22050 -1100 0    50   ~ 0
+RC3
+Text Label 22000 -1200 0    50   ~ 0
+RC4
+Text Label 22000 -1300 0    50   ~ 0
+RC5
+Wire Wire Line
+	21900 -1200 22300 -1200
+Wire Wire Line
+	21900 -1300 22300 -1300
+Wire Wire Line
+	22300 -1100 21900 -1100
+Wire Wire Line
+	23200 -1400 23600 -1400
+Text Label 21900 -1600 0    50   ~ 0
+RA4
+Text Label 21900 -1500 0    50   ~ 0
+RA5
+Wire Wire Line
+	22300 -1600 21700 -1600
+Wire Wire Line
+	22300 -1500 21700 -1500
+$Comp
+L Connector_Generic:Conn_01x08 J6
+U 1 1 60140207
+P 16550 -1800
+F 0 "J6" H 16630 -1808 50  0000 L CNN
+F 1 "Conn_01x08" H 16630 -1899 50  0000 L CNN
+F 2 "CLRLibrary:KK156-8" H 16550 -1800 50  0001 C CNN
+F 3 "~" H 16550 -1800 50  0001 C CNN
+	1    16550 -1800
+	1    0    0    -1  
+$EndComp
+Text Label 16100 -2100 0    50   ~ 0
+RA0
+Text Label 16100 -2000 0    50   ~ 0
+RA1
+Text Label 16100 -1900 0    50   ~ 0
+RA2
+Text Label 16100 -1800 0    50   ~ 0
+RA3
+Text Label 16100 -1700 0    50   ~ 0
+RA4
+Text Label 16100 -1600 0    50   ~ 0
+RA5
+Wire Wire Line
+	16350 -2100 15750 -2100
+Wire Wire Line
+	16350 -2000 15750 -2000
+Wire Wire Line
+	16350 -1900 15750 -1900
+Wire Wire Line
+	16350 -1800 15750 -1800
+Wire Wire Line
+	16350 -1700 15750 -1700
+Wire Wire Line
+	16350 -1600 15750 -1600
+Text Label 16100 -1400 0    50   ~ 0
+RA7
+Text Label 16100 -1500 0    50   ~ 0
+RA6
+Wire Wire Line
+	16350 -1500 15750 -1500
+Wire Wire Line
+	16350 -1400 15750 -1400
+$Comp
+L Connector_Generic:Conn_01x08 J7
+U 1 1 6014DC63
+P 17700 -1800
+F 0 "J7" H 17780 -1808 50  0000 L CNN
+F 1 "Conn_01x08" H 17780 -1899 50  0000 L CNN
+F 2 "CLRLibrary:KK156-8" H 17700 -1800 50  0001 C CNN
+F 3 "~" H 17700 -1800 50  0001 C CNN
+	1    17700 -1800
+	1    0    0    -1  
+$EndComp
+Text Label 17200 -2100 0    50   ~ 0
+RC0
+Text Label 17200 -2000 0    50   ~ 0
+RC1
+Text Label 17200 -1900 0    50   ~ 0
+RC2
+Wire Wire Line
+	17100 -2000 17500 -2000
+Text Label 17200 -1800 0    50   ~ 0
+RC3
+Wire Wire Line
+	17100 -2100 17500 -2100
+Wire Wire Line
+	17100 -1800 17500 -1800
+Wire Wire Line
+	17100 -1900 17500 -1900
+Text Label 17400 -1700 2    50   ~ 0
+RC4
+Text Label 17400 -1600 2    50   ~ 0
+RC5
+Text Label 17400 -1500 2    50   ~ 0
+RC6
+Text Label 17400 -1400 2    50   ~ 0
+RC7
+Wire Wire Line
+	17500 -1500 17100 -1500
+Wire Wire Line
+	17500 -1400 17100 -1400
+Wire Wire Line
+	17500 -1700 17100 -1700
+Wire Wire Line
+	17500 -1600 17100 -1600
+$Comp
+L power:GND #PWR?
+U 1 1 60156BAF
+P 17500 -250
+AR Path="/5CFC7757/60156BAF" Ref="#PWR?"  Part="1" 
+AR Path="/5CFEE74D/60156BAF" Ref="#PWR?"  Part="1" 
+AR Path="/5CE81FF5/60156BAF" Ref="#PWR?"  Part="1" 
+AR Path="/5CE982AE/60156BAF" Ref="#PWR?"  Part="1" 
+AR Path="/5BA655A7/5D01C728/60156BAF" Ref="#PWR?"  Part="1" 
+AR Path="/5D01CD70/60156BAF" Ref="#PWR?"  Part="1" 
+AR Path="/5D08CCAD/60156BAF" Ref="#PWR?"  Part="1" 
+AR Path="/5D117FD0/60156BAF" Ref="#PWR?"  Part="1" 
+AR Path="/60156BAF" Ref="#PWR02"  Part="1" 
+F 0 "#PWR02" H 17500 -500 50  0001 C CNN
+F 1 "GND" H 17500 -400 50  0000 C CNN
+F 2 "" H 17500 -250 50  0001 C CNN
+F 3 "" H 17500 -250 50  0001 C CNN
+	1    17500 -250
+	0    1    1    0   
+$EndComp
+Text Label 17350 -950 0    50   ~ 0
+5V
+Wire Wire Line
+	17500 -950 17150 -950
+$Comp
+L Connector_Generic:Conn_01x08 J8
+U 1 1 60163A78
+P 17700 -650
+F 0 "J8" H 17780 -658 50  0000 L CNN
+F 1 "Conn_01x08" H 17780 -749 50  0000 L CNN
+F 2 "CLRLibrary:KK156-8" H 17700 -650 50  0001 C CNN
+F 3 "~" H 17700 -650 50  0001 C CNN
+	1    17700 -650
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	17000 -350 17500 -350
+Text Label 17300 -350 2    50   ~ 0
+CLK
+Wire Wire Line
+	17050 -450 17500 -450
+Text Label 17400 -450 2    50   ~ 0
+PEROUT
+Wire Wire Line
+	17050 -550 17500 -550
+Text Label 17350 -550 2    50   ~ 0
+MSTOUT
+Wire Wire Line
+	17050 -650 17500 -650
+Text Label 17350 -650 2    50   ~ 0
+SYNC
+Text Label 17350 -750 2    60   ~ 0
+nRST
+Wire Wire Line
+	17500 -750 17000 -750
+Wire Wire Line
+	17500 -850 17000 -850
+Text Label 17350 -850 2    50   ~ 0
+RB0
+$Comp
+L Connector_Generic:Conn_01x08 J2
+U 1 1 6016D745
+P 13700 -1800
+F 0 "J2" H 13780 -1808 50  0000 L CNN
+F 1 "Conn_01x08" H 13780 -1899 50  0000 L CNN
+F 2 "Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical" H 13700 -1800 50  0001 C CNN
+F 3 "~" H 13700 -1800 50  0001 C CNN
+	1    13700 -1800
+	1    0    0    -1  
+$EndComp
+Text Label 13250 -2100 0    50   ~ 0
+RA0
+Text Label 13250 -2000 0    50   ~ 0
+RA1
+Text Label 13250 -1900 0    50   ~ 0
+RA2
+Text Label 13250 -1800 0    50   ~ 0
+RA3
+Text Label 13250 -1700 0    50   ~ 0
+RA4
+Text Label 13250 -1600 0    50   ~ 0
+RA5
+Wire Wire Line
+	13500 -2100 12900 -2100
+Wire Wire Line
+	13500 -2000 12900 -2000
+Wire Wire Line
+	13500 -1900 12900 -1900
+Wire Wire Line
+	13500 -1800 12900 -1800
+Wire Wire Line
+	13500 -1700 12900 -1700
+Wire Wire Line
+	13500 -1600 12900 -1600
+Text Label 13250 -1400 0    50   ~ 0
+RA7
+Text Label 13250 -1500 0    50   ~ 0
+RA6
+Wire Wire Line
+	13500 -1500 12900 -1500
+Wire Wire Line
+	13500 -1400 12900 -1400
+Text Label 14350 -2100 0    50   ~ 0
+RC0
+Text Label 14350 -2000 0    50   ~ 0
+RC1
+Text Label 14350 -1900 0    50   ~ 0
+RC2
+Wire Wire Line
+	14250 -2000 14650 -2000
+Text Label 14350 -1800 0    50   ~ 0
+RC3
+Wire Wire Line
+	14250 -2100 14650 -2100
+Wire Wire Line
+	14250 -1800 14650 -1800
+Wire Wire Line
+	14250 -1900 14650 -1900
+Text Label 14550 -1700 2    50   ~ 0
+RC4
+Text Label 14550 -1600 2    50   ~ 0
+RC5
+Text Label 14550 -1500 2    50   ~ 0
+RC6
+Text Label 14550 -1400 2    50   ~ 0
+RC7
+Wire Wire Line
+	14650 -1500 14250 -1500
+Wire Wire Line
+	14650 -1400 14250 -1400
+Wire Wire Line
+	14650 -1700 14250 -1700
+Wire Wire Line
+	14650 -1600 14250 -1600
+$Comp
+L power:GND #PWR?
+U 1 1 6016DA19
+P 14650 -250
+AR Path="/5CFC7757/6016DA19" Ref="#PWR?"  Part="1" 
+AR Path="/5CFEE74D/6016DA19" Ref="#PWR?"  Part="1" 
+AR Path="/5CE81FF5/6016DA19" Ref="#PWR?"  Part="1" 
+AR Path="/5CE982AE/6016DA19" Ref="#PWR?"  Part="1" 
+AR Path="/5BA655A7/5D01C728/6016DA19" Ref="#PWR?"  Part="1" 
+AR Path="/5D01CD70/6016DA19" Ref="#PWR?"  Part="1" 
+AR Path="/5D08CCAD/6016DA19" Ref="#PWR?"  Part="1" 
+AR Path="/5D117FD0/6016DA19" Ref="#PWR?"  Part="1" 
+AR Path="/6016DA19" Ref="#PWR01"  Part="1" 
+F 0 "#PWR01" H 14650 -500 50  0001 C CNN
+F 1 "GND" H 14650 -400 50  0000 C CNN
+F 2 "" H 14650 -250 50  0001 C CNN
+F 3 "" H 14650 -250 50  0001 C CNN
+	1    14650 -250
+	0    1    1    0   
+$EndComp
+Text Label 14500 -950 0    50   ~ 0
+5V
+Wire Wire Line
+	14650 -950 14300 -950
+Wire Wire Line
+	14150 -350 14650 -350
+Text Label 14450 -350 2    50   ~ 0
+CLK
+Wire Wire Line
+	14200 -450 14650 -450
+Text Label 14550 -450 2    50   ~ 0
+PEROUT
+Wire Wire Line
+	14200 -550 14650 -550
+Text Label 14500 -550 2    50   ~ 0
+MSTOUT
+Wire Wire Line
+	14200 -650 14650 -650
+Text Label 14500 -650 2    50   ~ 0
+SYNC
+Text Label 14500 -750 2    60   ~ 0
+nRST
+Wire Wire Line
+	14650 -750 14150 -750
+Wire Wire Line
+	14650 -850 14150 -850
+Text Label 14500 -850 2    50   ~ 0
+RB0
+$Comp
+L Connector_Generic:Conn_01x08 J4
+U 1 1 60178793
+P 14850 -1800
+F 0 "J4" H 14930 -1808 50  0000 L CNN
+F 1 "Conn_01x08" H 14930 -1899 50  0000 L CNN
+F 2 "Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical" H 14850 -1800 50  0001 C CNN
+F 3 "~" H 14850 -1800 50  0001 C CNN
+	1    14850 -1800
+	1    0    0    -1  
+$EndComp
+$Comp
+L Connector_Generic:Conn_01x08 J5
+U 1 1 60178ECC
+P 14850 -650
+F 0 "J5" H 14930 -658 50  0000 L CNN
+F 1 "Conn_01x08" H 14930 -749 50  0000 L CNN
+F 2 "Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical" H 14850 -650 50  0001 C CNN
+F 3 "~" H 14850 -650 50  0001 C CNN
+	1    14850 -650
+	1    0    0    -1  
+$EndComp
+$Comp
+L Device:C C?
+U 1 1 60179E5F
+P 19450 1150
+AR Path="/5CFC7757/60179E5F" Ref="C?"  Part="1" 
+AR Path="/5CFEE74D/60179E5F" Ref="C?"  Part="1" 
+AR Path="/5CE81FF5/60179E5F" Ref="C?"  Part="1" 
+AR Path="/5CE982AE/60179E5F" Ref="C?"  Part="1" 
+AR Path="/5BA655A7/5D01C728/60179E5F" Ref="C?"  Part="1" 
+AR Path="/5D01CD70/60179E5F" Ref="C?"  Part="1" 
+AR Path="/5D08CCAD/60179E5F" Ref="C?"  Part="1" 
+AR Path="/5D117FD0/60179E5F" Ref="C?"  Part="1" 
+AR Path="/60179E5F" Ref="C3"  Part="1" 
+F 0 "C3" H 19475 1250 50  0000 L CNN
+F 1 "302010138" H 19475 1050 50  0000 L CNN
+F 2 "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder" H 19488 1000 50  0001 C CNN
+F 3 "" H 19450 1150 50  0001 C CNN
+	1    19450 1150
+	1    0    0    -1  
+$EndComp
+$Comp
+L Device:C C?
+U 1 1 6017A220
+P 19750 1150
+AR Path="/5CFC7757/6017A220" Ref="C?"  Part="1" 
+AR Path="/5CFEE74D/6017A220" Ref="C?"  Part="1" 
+AR Path="/5CE81FF5/6017A220" Ref="C?"  Part="1" 
+AR Path="/5CE982AE/6017A220" Ref="C?"  Part="1" 
+AR Path="/5BA655A7/5D01C728/6017A220" Ref="C?"  Part="1" 
+AR Path="/5D01CD70/6017A220" Ref="C?"  Part="1" 
+AR Path="/5D08CCAD/6017A220" Ref="C?"  Part="1" 
+AR Path="/5D117FD0/6017A220" Ref="C?"  Part="1" 
+AR Path="/6017A220" Ref="C4"  Part="1" 
+F 0 "C4" H 19775 1250 50  0000 L CNN
+F 1 "302010138" H 19775 1050 50  0000 L CNN
+F 2 "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder" H 19788 1000 50  0001 C CNN
+F 3 "" H 19750 1150 50  0001 C CNN
+	1    19750 1150
+	1    0    0    -1  
+$EndComp
+$Comp
+L Device:C C?
+U 1 1 6017A57D
+P 18650 1600
+AR Path="/5CFC7757/6017A57D" Ref="C?"  Part="1" 
+AR Path="/5CFEE74D/6017A57D" Ref="C?"  Part="1" 
+AR Path="/5CE81FF5/6017A57D" Ref="C?"  Part="1" 
+AR Path="/5CE982AE/6017A57D" Ref="C?"  Part="1" 
+AR Path="/5BA655A7/5D01C728/6017A57D" Ref="C?"  Part="1" 
+AR Path="/5D01CD70/6017A57D" Ref="C?"  Part="1" 
+AR Path="/5D08CCAD/6017A57D" Ref="C?"  Part="1" 
+AR Path="/5D117FD0/6017A57D" Ref="C?"  Part="1" 
+AR Path="/6017A57D" Ref="C1"  Part="1" 
+F 0 "C1" H 18675 1700 50  0000 L CNN
+F 1 "302010138" H 18675 1500 50  0000 L CNN
+F 2 "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder" H 18688 1450 50  0001 C CNN
+F 3 "" H 18650 1600 50  0001 C CNN
+	1    18650 1600
+	1    0    0    -1  
+$EndComp
+$Comp
+L Device:C C?
+U 1 1 6017A93C
+P 19250 1600
+AR Path="/5CFC7757/6017A93C" Ref="C?"  Part="1" 
+AR Path="/5CFEE74D/6017A93C" Ref="C?"  Part="1" 
+AR Path="/5CE81FF5/6017A93C" Ref="C?"  Part="1" 
+AR Path="/5CE982AE/6017A93C" Ref="C?"  Part="1" 
+AR Path="/5BA655A7/5D01C728/6017A93C" Ref="C?"  Part="1" 
+AR Path="/5D01CD70/6017A93C" Ref="C?"  Part="1" 
+AR Path="/5D08CCAD/6017A93C" Ref="C?"  Part="1" 
+AR Path="/5D117FD0/6017A93C" Ref="C?"  Part="1" 
+AR Path="/6017A93C" Ref="C2"  Part="1" 
+F 0 "C2" H 19275 1700 50  0000 L CNN
+F 1 "302010138" H 19275 1500 50  0000 L CNN
+F 2 "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder" H 19288 1450 50  0001 C CNN
+F 3 "" H 19250 1600 50  0001 C CNN
+	1    19250 1600
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	19750 1000 19750 850 
+Connection ~ 19750 850 
+Wire Wire Line
+	19450 1000 19450 850 
+Connection ~ 19450 850 
+Wire Wire Line
+	19450 850  19750 850 
+$Comp
+L power:GND #PWR?
+U 1 1 6018A6DA
+P 20200 1300
+AR Path="/5CFC7757/6018A6DA" Ref="#PWR?"  Part="1" 
+AR Path="/5CFEE74D/6018A6DA" Ref="#PWR?"  Part="1" 
+AR Path="/5CE81FF5/6018A6DA" Ref="#PWR?"  Part="1" 
+AR Path="/5CE982AE/6018A6DA" Ref="#PWR?"  Part="1" 
+AR Path="/5BA655A7/5D01C728/6018A6DA" Ref="#PWR?"  Part="1" 
+AR Path="/5D01CD70/6018A6DA" Ref="#PWR?"  Part="1" 
+AR Path="/5D08CCAD/6018A6DA" Ref="#PWR?"  Part="1" 
+AR Path="/5D117FD0/6018A6DA" Ref="#PWR?"  Part="1" 
+AR Path="/6018A6DA" Ref="#PWR011"  Part="1" 
+F 0 "#PWR011" H 20200 1050 50  0001 C CNN
+F 1 "GND" H 20200 1150 50  0000 C CNN
+F 2 "" H 20200 1300 50  0001 C CNN
+F 3 "" H 20200 1300 50  0001 C CNN
+	1    20200 1300
+	0    -1   -1   0   
+$EndComp
+Wire Wire Line
+	19450 1300 19750 1300
+Connection ~ 19750 1300
+Wire Wire Line
+	19750 1300 20200 1300
+$Comp
+L power:GND #PWR?
+U 1 1 6019D580
+P 18950 1150
+AR Path="/5CFC7757/6019D580" Ref="#PWR?"  Part="1" 
+AR Path="/5CFEE74D/6019D580" Ref="#PWR?"  Part="1" 
+AR Path="/5CE81FF5/6019D580" Ref="#PWR?"  Part="1" 
+AR Path="/5CE982AE/6019D580" Ref="#PWR?"  Part="1" 
+AR Path="/5BA655A7/5D01C728/6019D580" Ref="#PWR?"  Part="1" 
+AR Path="/5D01CD70/6019D580" Ref="#PWR?"  Part="1" 
+AR Path="/5D08CCAD/6019D580" Ref="#PWR?"  Part="1" 
+AR Path="/5D117FD0/6019D580" Ref="#PWR?"  Part="1" 
+AR Path="/6019D580" Ref="#PWR?"  Part="1" 
+F 0 "#PWR?" H 18950 900 50  0001 C CNN
+F 1 "GND" H 18950 1000 50  0000 C CNN
+F 2 "" H 18950 1150 50  0001 C CNN
+F 3 "" H 18950 1150 50  0001 C CNN
+	1    18950 1150
+	1    0    0    -1  
+$EndComp
+$EndSCHEMATC

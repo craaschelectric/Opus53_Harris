@@ -1,0 +1,187 @@
+import FreeCAD as App
+import Part
+
+# Create new document
+doc = App.newDocument("OLED_096_Bezel")
+
+# ============================================
+# 0.96" OLED Module Dimensions (from datasheet image)
+# ============================================
+pcb_width = 27.30       # mm (PCB X dimension)
+pcb_height = 27.80      # mm (PCB Y dimension)
+module_thickness = 11.3 # mm (total thickness including components)
+
+# Active display area
+active_width = 21.74    # mm
+active_height = 10.86   # mm
+
+# Display position - active area bottom is 6.65mm from PCB bottom
+active_bottom_from_pcb_bottom = 6.65
+active_center_y = active_bottom_from_pcb_bottom + active_height / 2
+display_offset_y = active_center_y - pcb_height / 2
+
+# OLED mounting holes: 2mm ID, positioned 2mm from edges
+oled_hole_edge_offset = 2.0
+oled_mount_spacing_x = pcb_width - 2 * oled_hole_edge_offset
+oled_mount_spacing_y = pcb_height - 2 * oled_hole_edge_offset
+
+# ============================================
+# Bezel Design Parameters
+# ============================================
+bezel_thickness = 3.0
+wall_thickness = 3.0
+wall_height = module_thickness + 1.0  # 12.3mm
+
+# Clearances
+pcb_clearance_x = 0.5   # Small clearance on top/bottom (near wall)
+pcb_clearance_y = 0.5   # Small clearance on top/bottom (near wall)
+
+# OLED mounting standoffs
+oled_standoff_diameter = 5.0
+oled_standoff_height = 4.0
+oled_pilot_hole_dia = 1.5
+oled_pilot_depth = oled_standoff_height + 5.0
+
+# Corner mounting bosses
+boss_diameter = 8.0
+boss_height = wall_height
+boss_hole_diameter = 3.5
+
+# Display cutout
+window_clearance = 0.5
+lcd_cutout_width = active_width + 2 * window_clearance
+lcd_cutout_height = active_height + 2 * window_clearance
+
+# ============================================
+# Calculated Dimensions
+# ============================================
+# Width: needs room for bosses on sides (outside PCB area)
+cavity_width = pcb_width + 2 * pcb_clearance_x + 2 * boss_diameter
+
+# Height: PCB close to top/bottom walls (just clearance, no bosses)
+cavity_height = pcb_height + 2 * pcb_clearance_y
+
+# Outer dimensions
+total_width = cavity_width + 2 * wall_thickness
+total_height = cavity_height + 2 * wall_thickness
+
+# Boss positions - on the sides, outside PCB area, centered vertically
+boss_offset_x = pcb_width/2 + pcb_clearance_x + boss_diameter/2
+boss_offset_y = pcb_height/2 - oled_hole_edge_offset  # Align with OLED mounting holes Y position
+
+# ============================================
+# Build the Bezel
+# ============================================
+
+# 1. Create front plate
+front_plate = Part.makeBox(
+    total_width,
+    total_height,
+    bezel_thickness,
+    App.Vector(-total_width/2, -total_height/2, 0)
+)
+
+# 2. Create perimeter wall
+outer_box = Part.makeBox(
+    total_width,
+    total_height,
+    wall_height,
+    App.Vector(-total_width/2, -total_height/2, -wall_height)
+)
+
+inner_cavity = Part.makeBox(
+    cavity_width,
+    cavity_height,
+    wall_height + 1,
+    App.Vector(-cavity_width/2, -cavity_height/2, -wall_height - 0.5)
+)
+
+wall = outer_box.cut(inner_cavity)
+
+# 3. Combine front plate and wall
+bezel = front_plate.fuse(wall)
+
+# 4. Cut display window
+window_cut = Part.makeBox(
+    lcd_cutout_width,
+    lcd_cutout_height,
+    bezel_thickness + 2,
+    App.Vector(-lcd_cutout_width/2, 
+               display_offset_y - lcd_cutout_height/2, 
+               -1)
+)
+bezel = bezel.cut(window_cut)
+
+# 5. Add OLED mounting standoffs
+oled_standoff_positions = [
+    App.Vector(-oled_mount_spacing_x/2, -oled_mount_spacing_y/2, 0),
+    App.Vector( oled_mount_spacing_x/2, -oled_mount_spacing_y/2, 0),
+    App.Vector(-oled_mount_spacing_x/2,  oled_mount_spacing_y/2, 0),
+    App.Vector( oled_mount_spacing_x/2,  oled_mount_spacing_y/2, 0),
+]
+
+for pos in oled_standoff_positions:
+    standoff = Part.makeCylinder(
+        oled_standoff_diameter / 2,
+        oled_standoff_height,
+        App.Vector(pos.x, pos.y, -oled_standoff_height)
+    )
+    bezel = bezel.fuse(standoff)
+    
+    pilot = Part.makeCylinder(
+        oled_pilot_hole_dia / 2,
+        oled_pilot_depth,
+        App.Vector(pos.x, pos.y, -oled_pilot_depth + 0.5)
+    )
+    bezel = bezel.cut(pilot)
+
+# 6. Add corner mounting bosses - on the sides only
+boss_positions = [
+    App.Vector(-boss_offset_x, -boss_offset_y, 0),
+    App.Vector( boss_offset_x, -boss_offset_y, 0),
+    App.Vector(-boss_offset_x,  boss_offset_y, 0),
+    App.Vector( boss_offset_x,  boss_offset_y, 0),
+]
+
+for pos in boss_positions:
+    boss = Part.makeCylinder(
+        boss_diameter / 2,
+        boss_height,
+        App.Vector(pos.x, pos.y, -boss_height)
+    )
+    bezel = bezel.fuse(boss)
+    
+    boss_hole = Part.makeCylinder(
+        boss_hole_diameter / 2,
+        boss_height + bezel_thickness + 2,
+        App.Vector(pos.x, pos.y, -boss_height - 1)
+    )
+    bezel = bezel.cut(boss_hole)
+
+# ============================================
+# Create the Part in FreeCAD
+# ============================================
+bezel_obj = doc.addObject("Part::Feature", "OLED_Bezel")
+bezel_obj.Shape = bezel
+bezel_obj.ViewObject.ShapeColor = (0.2, 0.2, 0.2)
+
+doc.recompute()
+
+import FreeCADGui
+FreeCADGui.ActiveDocument.ActiveView.fitAll()
+
+# ============================================
+# Print Summary
+# ============================================
+print("\n" + "="*60)
+print("0.96\" OLED Bezel (Rectangular)")
+print("="*60)
+print(f"Outer dimensions: {total_width:.2f}mm x {total_height:.2f}mm")
+print(f"Aspect ratio: {total_width/total_height:.2f}:1")
+print(f"Total depth: {bezel_thickness + wall_height:.1f}mm")
+print(f"Cavity: {cavity_width:.2f}mm x {cavity_height:.2f}mm")
+print(f"\nOLED PCB: {pcb_width}mm x {pcb_height}mm")
+print(f"Gap to top/bottom walls: {pcb_clearance_y + wall_thickness:.1f}mm")
+print(f"\nDisplay window: {lcd_cutout_width:.2f}mm x {lcd_cutout_height:.2f}mm")
+print(f"\nBoss spacing: {boss_offset_x*2:.1f}mm x {boss_offset_y*2:.1f}mm")
+print("="*60)
