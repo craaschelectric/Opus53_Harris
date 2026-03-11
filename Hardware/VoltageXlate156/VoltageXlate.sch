@@ -1,0 +1,358 @@
+EESchema Schematic File Version 2
+LIBS:power
+LIBS:device
+LIBS:switches
+LIBS:relays
+LIBS:motors
+LIBS:transistors
+LIBS:conn
+LIBS:linear
+LIBS:regul
+LIBS:74xx
+LIBS:cmos4000
+LIBS:adc-dac
+LIBS:memory
+LIBS:xilinx
+LIBS:microcontrollers
+LIBS:dsp
+LIBS:microchip
+LIBS:analog_switches
+LIBS:motorola
+LIBS:texas
+LIBS:intel
+LIBS:audio
+LIBS:interface
+LIBS:digital-audio
+LIBS:philips
+LIBS:display
+LIBS:cypress
+LIBS:siliconi
+LIBS:opto
+LIBS:atmel
+LIBS:contrib
+LIBS:valves
+LIBS:VoltageXlate-cache
+EELAYER 25 0
+EELAYER END
+$Descr A4 11693 8268
+encoding utf-8
+Sheet 1 1
+Title ""
+Date ""
+Rev ""
+Comp ""
+Comment1 ""
+Comment2 ""
+Comment3 ""
+Comment4 ""
+$EndDescr
+$Comp
+L Conn_01x01 J1
+U 1 1 5AB08374
+P 9500 4150
+F 0 "J1" H 9500 4250 50  0000 C CNN
+F 1 "Conn_01x01" H 9500 4050 50  0000 C CNN
+F 2 "Connectors:1pin" H 9500 4150 50  0001 C CNN
+F 3 "" H 9500 4150 50  0001 C CNN
+	1    9500 4150
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	3150 2600 8000 2600
+Wire Wire Line
+	3150 2700 8000 2700
+Wire Wire Line
+	3150 2800 8000 2800
+Wire Wire Line
+	3150 2900 8000 2900
+Wire Wire Line
+	3150 3000 8000 3000
+Wire Wire Line
+	3150 3100 8000 3100
+Wire Wire Line
+	3150 3200 8000 3200
+Wire Wire Line
+	3150 3300 8000 3300
+Wire Wire Line
+	3600 4500 6500 4500
+Connection ~ 3850 3300
+Connection ~ 3950 3200
+Connection ~ 4050 3100
+Connection ~ 4150 3000
+Connection ~ 4250 2900
+Connection ~ 4350 2800
+Connection ~ 4450 2700
+Connection ~ 4550 2600
+Connection ~ 4150 4400
+Wire Wire Line
+	3600 4500 3600 4400
+Wire Wire Line
+	3600 4400 3100 4400
+Connection ~ 4250 4500
+Wire Wire Line
+	3550 4650 3550 4500
+Wire Wire Line
+	3550 4500 3100 4500
+Connection ~ 4350 4650
+Wire Wire Line
+	3500 4750 3500 4600
+Wire Wire Line
+	3500 4600 3100 4600
+Connection ~ 4450 4750
+Wire Wire Line
+	3450 4850 3450 4700
+Wire Wire Line
+	3450 4700 3100 4700
+Connection ~ 4550 4850
+Wire Wire Line
+	2750 3300 2450 3300
+Wire Wire Line
+	2450 2200 2450 5100
+Wire Wire Line
+	2450 4700 2700 4700
+Connection ~ 2450 4700
+Wire Wire Line
+	3550 4650 7300 4650
+Wire Wire Line
+	3500 4750 7300 4750
+Wire Wire Line
+	3450 4850 7300 4850
+Wire Wire Line
+	9300 2600 8400 2600
+Wire Wire Line
+	8400 2700 9300 2700
+Wire Wire Line
+	9300 2800 8400 2800
+Wire Wire Line
+	8400 2900 9300 2900
+Wire Wire Line
+	9300 3000 8400 3000
+Wire Wire Line
+	8400 3100 9300 3100
+Wire Wire Line
+	9300 3200 8400 3200
+Wire Wire Line
+	8400 3300 9300 3300
+Wire Wire Line
+	8350 4850 7700 4850
+Wire Wire Line
+	8400 4750 7700 4750
+Wire Wire Line
+	8450 4650 7700 4650
+Wire Wire Line
+	8500 4550 7700 4550
+Wire Wire Line
+	6500 4500 6500 4550
+Wire Wire Line
+	6500 4550 7300 4550
+Wire Wire Line
+	2700 4000 2450 4000
+Connection ~ 2450 4000
+$Comp
+L R_Pack04 RN4
+U 1 1 5C2A5840
+P 8200 2800
+F 0 "RN4" V 7900 2800 50  0000 C CNN
+F 1 "R_Pack04" V 8400 2800 50  0000 C CNN
+F 2 "CLRLibrary:RA2012-8" V 8475 2800 50  0001 C CNN
+F 3 "" H 8200 2800 50  0001 C CNN
+	1    8200 2800
+	0    -1   1    0   
+$EndComp
+$Comp
+L R_Pack04 RN9
+U 1 1 5C2A5940
+P 8200 3200
+F 0 "RN9" V 7900 3200 50  0000 C CNN
+F 1 "R_Pack04" V 8400 3200 50  0000 C CNN
+F 2 "CLRLibrary:RA2012-8" V 8475 3200 50  0001 C CNN
+F 3 "" H 8200 3200 50  0001 C CNN
+	1    8200 3200
+	0    -1   1    0   
+$EndComp
+$Comp
+L R_Pack04 RN3
+U 1 1 5C2A5984
+P 7500 4750
+F 0 "RN3" V 7200 4750 50  0000 C CNN
+F 1 "R_Pack04" V 7700 4750 50  0000 C CNN
+F 2 "CLRLibrary:RA2012-8" V 7775 4750 50  0001 C CNN
+F 3 "" H 7500 4750 50  0001 C CNN
+	1    7500 4750
+	0    -1   1    0   
+$EndComp
+$Comp
+L R_Pack04 RN1
+U 1 1 5C2A59E2
+P 2900 4600
+F 0 "RN1" V 2600 4600 50  0000 C CNN
+F 1 "R_Pack04" V 3100 4600 50  0000 C CNN
+F 2 "CLRLibrary:RA2012-8" V 3175 4600 50  0001 C CNN
+F 3 "" H 2900 4600 50  0001 C CNN
+	1    2900 4600
+	0    1    1    0   
+$EndComp
+Wire Wire Line
+	2700 4400 2450 4400
+Connection ~ 2450 4400
+Wire Wire Line
+	2700 4500 2450 4500
+Connection ~ 2450 4500
+Wire Wire Line
+	2700 4600 2450 4600
+Connection ~ 2450 4600
+$Comp
+L Conn_01x12 J3
+U 1 1 5C2A57B6
+P 9500 3100
+F 0 "J3" H 9500 3700 50  0000 C CNN
+F 1 "Conn_01x12" H 9500 2400 50  0000 C CNN
+F 2 "CLRConnector:KK156-12" H 9500 3100 50  0001 C CNN
+F 3 "" H 9500 3100 50  0001 C CNN
+	1    9500 3100
+	1    0    0    -1  
+$EndComp
+$Comp
+L Conn_01x13 J2
+U 1 1 5C2A5CC7
+P 5800 1850
+F 0 "J2" H 5800 2550 50  0000 C CNN
+F 1 "Conn_01x13" H 5800 1150 50  0000 C CNN
+F 2 "CLRLibrary:PTSA_1.5_13-3.5-Z" H 5800 1850 50  0001 C CNN
+F 3 "" H 5800 1850 50  0001 C CNN
+	1    5800 1850
+	0    -1   -1   0   
+$EndComp
+Wire Wire Line
+	2450 2200 5200 2200
+Wire Wire Line
+	5200 2200 5200 2050
+Connection ~ 2450 3300
+Wire Wire Line
+	5300 2050 5300 2600
+Connection ~ 5300 2600
+Wire Wire Line
+	5400 2050 5400 2700
+Connection ~ 5400 2700
+Wire Wire Line
+	5500 2050 5500 2800
+Connection ~ 5500 2800
+Wire Wire Line
+	5600 2050 5600 2900
+Connection ~ 5600 2900
+Wire Wire Line
+	5700 2050 5700 3000
+Connection ~ 5700 3000
+Wire Wire Line
+	5800 2050 5800 3100
+Connection ~ 5800 3100
+Wire Wire Line
+	5900 2050 5900 3200
+Connection ~ 5900 3200
+Wire Wire Line
+	6000 2050 6000 3300
+Connection ~ 6000 3300
+Wire Wire Line
+	6100 2050 6100 4500
+Connection ~ 6100 4500
+Wire Wire Line
+	6200 2050 6200 4650
+Connection ~ 6200 4650
+Wire Wire Line
+	6300 2050 6300 4750
+Connection ~ 6300 4750
+Wire Wire Line
+	6400 2050 6400 4850
+Connection ~ 6400 4850
+Wire Wire Line
+	8500 4550 8500 3400
+Wire Wire Line
+	8500 3400 9300 3400
+Wire Wire Line
+	9300 3500 8450 3500
+Wire Wire Line
+	8450 3500 8450 4650
+Wire Wire Line
+	8400 4750 8400 3600
+Wire Wire Line
+	8400 3600 9300 3600
+Wire Wire Line
+	9300 3700 8350 3700
+Wire Wire Line
+	8350 3700 8350 4850
+$Comp
+L R R1
+U 1 1 5C2A6C81
+P 9050 4300
+F 0 "R1" V 9130 4300 50  0000 C CNN
+F 1 "R" V 9050 4300 50  0000 C CNN
+F 2 "SeeedOPL-Resistor-2016:R0603" V 8980 4300 50  0001 C CNN
+F 3 "" H 9050 4300 50  0001 C CNN
+	1    9050 4300
+	1    0    0    -1  
+$EndComp
+$Comp
+L R R2
+U 1 1 5C2A6CF3
+P 9050 4750
+F 0 "R2" V 9130 4750 50  0000 C CNN
+F 1 "R" V 9050 4750 50  0000 C CNN
+F 2 "SeeedOPL-Resistor-2016:R0603" V 8980 4750 50  0001 C CNN
+F 3 "" H 9050 4750 50  0001 C CNN
+	1    9050 4750
+	1    0    0    -1  
+$EndComp
+$Comp
+L Conn_01x01 J4
+U 1 1 5C2A6D37
+P 9500 4550
+F 0 "J4" H 9500 4650 50  0000 C CNN
+F 1 "Conn_01x01" H 9500 4450 50  0000 C CNN
+F 2 "Connectors:1pin" H 9500 4550 50  0001 C CNN
+F 3 "" H 9500 4550 50  0001 C CNN
+	1    9500 4550
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	9300 4150 9050 4150
+Wire Wire Line
+	9050 4450 9050 4600
+Wire Wire Line
+	9300 4550 9050 4550
+Connection ~ 9050 4550
+Wire Wire Line
+	9050 4900 9050 5000
+Wire Wire Line
+	9050 5000 2450 5000
+Connection ~ 2450 5000
+$Comp
+L R_Pack04 RN2
+U 1 1 5C2A6F95
+P 2950 2700
+F 0 "RN2" V 2650 2700 50  0000 C CNN
+F 1 "R_Pack04" V 3150 2700 50  0000 C CNN
+F 2 "CLRLibrary:RA2012-8" V 3225 2700 50  0001 C CNN
+F 3 "" H 2950 2700 50  0001 C CNN
+	1    2950 2700
+	0    -1   -1   0   
+$EndComp
+$Comp
+L R_Pack04 RN5
+U 1 1 5C2A7020
+P 2950 3100
+F 0 "RN5" V 2650 3100 50  0000 C CNN
+F 1 "R_Pack04" V 3150 3100 50  0000 C CNN
+F 2 "CLRLibrary:RA2012-8" V 3225 3100 50  0001 C CNN
+F 3 "" H 2950 3100 50  0001 C CNN
+	1    2950 3100
+	0    -1   -1   0   
+$EndComp
+Wire Wire Line
+	2750 3300 2750 2600
+Connection ~ 2750 2700
+Connection ~ 2750 2800
+Connection ~ 2750 2900
+Connection ~ 2750 3000
+Connection ~ 2750 3100
+Connection ~ 2750 3200
+$EndSCHEMATC
